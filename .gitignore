@@ -1,0 +1,4 @@
+deployment/
+releases/
+tmp/
+*.lock
